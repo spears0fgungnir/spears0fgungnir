@@ -1,4 +1,10 @@
-## Hi there 👋
+Hi and welcome to my github!
+
+I'm trying to become a systems a dev and a somewhat competent competitive programmer. I'm also interested in development of programming languages, functional programming and other fun stuff like that. *And most importantly I use Arch btw..............*
+
+The languages I frequently use are C/C++, Rust, Python, Typescript, Lua and some Haskell.
+
+**NO GENERATIVE AI HAS BEEN USED TO PRODUCE THE CODE IN ANY OF MY PUBLICLY AVAILABLE REPOSITORIES**
 
 <!--
 **spears0fgungnir/spears0fgungnir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
